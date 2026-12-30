@@ -135,6 +135,28 @@
         ]
       },
       {
+        "name": "Dodec",
+        "preview":"/static/img/preview/stations/Dodec.png",
+        "desc": "The Dodec station.",
+        "fanmade": true,
+        "designer_info": [
+          {
+            "name":"jovanblazek",
+            "url":"https://github.com/jovanblazek"
+          }
+        ],
+        "formats": [
+          {
+            "format":"PNG",
+            "link":"/static/img/stations/Dodec.png"
+          },
+          {
+            "format":"SVG",
+            "link":"/static/img/stations/Dodec.svg"
+          }
+        ]
+      },
+      {
         "name": "Outpost",
         "preview":"/static/img/preview/stations/Outpost.png",
         "desc": "The Outpost station.",
